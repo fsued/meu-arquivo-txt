@@ -1,0 +1,21 @@
+[PERSONAGEM] vestindo traje espacial NASA detalhado, flutuando em órbita, Terra visível ao fundo com nuvens e oceanos nítidos, reflexos realistas no visor do capacete, estrelas pontuais no espaço profundo, iluminação solar lateral dramática, ultra realista, fotorrealismo espacial, 8K.
+
+IDENTIDADE PRESERVADA OBRIGATÓRIA:
+- Uso obrigatório da foto enviada como referência facial
+- Não alterar traços faciais
+- Não embelezar ou modificar características
+- Preservar textura real da pele e marcas naturais
+
+
+{
+  "task": "profile_photo_realistic_generation",
+  "source_image": "uploaded_image",
+  "objective": "Gerar foto profissional com preservação total de identidade.",
+  "identity_rules": {
+    "face_reference_required": true,
+    "identity_lock": "maximum",
+    "no_beautification": true,
+    "no_face_modification": true,
+    "preserve_skin_texture": true
+  }
+}
